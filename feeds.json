@@ -301,5 +301,35 @@
     "name": "LayerX Tech Blog",
     "url": "https://tech.layerx.co.jp/feed",
     "mode": "select"
+  },
+  {
+    "name": "KAKEHASHI Tech Blog",
+    "url": "https://kakehashi-dev.hatenablog.com/feed",
+    "mode": "select"
+  },
+  {
+    "name": "Claude Code Releases",
+    "url": "https://github.com/anthropics/claude-code/releases.atom",
+    "mode": "select"
+  },
+  {
+    "name": "Cursor Changelog",
+    "url": "https://cursor.com/changelog/rss.xml",
+    "mode": "all"
+  },
+  {
+    "name": "薬事日報",
+    "url": "https://www.yakuji.co.jp/feed",
+    "mode": "select"
+  },
+  {
+    "name": "デジタル庁",
+    "url": "https://www.digital.go.jp/rss/news.xml",
+    "mode": "select"
+  },
+  {
+    "name": "HL7 Blog",
+    "url": "https://blog.hl7.org/rss.xml",
+    "mode": "select"
   }
 ]
