@@ -13333,24 +13333,24 @@
   "fetch": {
     "00363c6eef840a8667b8299e903220344bca867a83d4e617547552a413ff22b7": {
       "method": "http",
-      "attempts": 1,
+      "attempts": 2,
       "failures": 0,
-      "last_attempt": "2026-12-13T15:11:38.44202965Z",
-      "last_seen": "2026-12-13T15:11:38.44202965Z"
+      "last_attempt": "2026-12-13T15:17:52.980492549Z",
+      "last_seen": "2026-12-13T15:17:52.980492549Z"
     },
     "0b30603bc94a6ef3937534a74ccffd72101cfd7b6a6e45a8429008792698b14a": {
       "method": "http",
-      "attempts": 1,
+      "attempts": 2,
       "failures": 0,
-      "last_attempt": "2026-12-13T15:11:47.90889969Z",
-      "last_seen": "2026-12-13T15:11:47.90889969Z"
+      "last_attempt": "2026-12-13T15:18:06.721732305Z",
+      "last_seen": "2026-12-13T15:18:06.721732305Z"
     },
     "0df9f1fb5e85cc45221e211abd3a281804414edad0f90627ced3012e080e9ae2": {
       "method": "http",
-      "attempts": 1,
+      "attempts": 2,
       "failures": 0,
-      "last_attempt": "2026-12-13T15:11:36.42387181Z",
-      "last_seen": "2026-12-13T15:11:36.42387181Z"
+      "last_attempt": "2026-12-13T15:17:47.423269023Z",
+      "last_seen": "2026-12-13T15:17:47.423269023Z"
     },
     "0f5fa25a38888520377ae3dd8ce7eca992e644bc60c4680a3dd62790037cbefd": {
       "method": "ja4",
@@ -13370,17 +13370,17 @@
     },
     "11bf679f81f4b33e72f09c4c855341852dfb7c99094e5e36f7ff19a7c2df227d": {
       "method": "http",
-      "attempts": 1,
+      "attempts": 2,
       "failures": 0,
-      "last_attempt": "2026-12-13T15:11:42.85886276Z",
-      "last_seen": "2026-12-13T15:11:42.85886276Z"
+      "last_attempt": "2026-12-13T15:17:58.867304091Z",
+      "last_seen": "2026-12-13T15:17:58.867304091Z"
     },
     "127296077af2fdc6bff35a95c8994aa80a5d73b7c7703cba49e54ed48a959b0c": {
       "method": "http",
-      "attempts": 1,
+      "attempts": 2,
       "failures": 0,
-      "last_attempt": "2026-12-13T15:11:50.131677133Z",
-      "last_seen": "2026-12-13T15:11:50.131677133Z"
+      "last_attempt": "2026-12-13T15:18:09.398532073Z",
+      "last_seen": "2026-12-13T15:18:09.398532073Z"
     },
     "156b61ace7782fc8eef609daba7b0384729be1ea9282aaa6bbf951b9062373a5": {
       "method": "ja4",
@@ -13416,17 +13416,17 @@
     },
     "1903ad29e5245488654fd1980e8e5610a5a60378c26fd24b16f0fa10a0ffc5b6": {
       "method": "http",
-      "attempts": 1,
+      "attempts": 2,
       "failures": 0,
-      "last_attempt": "2026-12-13T15:11:51.545599497Z",
-      "last_seen": "2026-12-13T15:11:51.545599497Z"
+      "last_attempt": "2026-12-13T15:18:11.429311195Z",
+      "last_seen": "2026-12-13T15:18:11.429311195Z"
     },
     "198f14e243a0e4b871959199ec5d42ad7e21cdee51ca38cfef34670cac16e297": {
       "method": "http",
-      "attempts": 1,
+      "attempts": 2,
       "failures": 0,
-      "last_attempt": "2026-12-13T15:11:27.905790066Z",
-      "last_seen": "2026-12-13T15:11:27.905790066Z"
+      "last_attempt": "2026-12-13T15:17:24.688410732Z",
+      "last_seen": "2026-12-13T15:17:24.688410732Z"
     },
     "1af8e2479e9fb4751ef8599339792cf4a9c0f0f1123b24d5ea44ea1f3efb3c32": {
       "method": "ja4",
@@ -13444,59 +13444,59 @@
     },
     "21a4308dfea0711158fad911055fe115d35bd56384370ed548f6f3644c7dd53f": {
       "method": "http",
-      "attempts": 1,
+      "attempts": 2,
       "failures": 0,
-      "last_attempt": "2026-12-13T15:11:30.277858061Z",
-      "last_seen": "2026-12-13T15:11:30.277858061Z"
+      "last_attempt": "2026-12-13T15:17:28.049930482Z",
+      "last_seen": "2026-12-13T15:17:28.049930482Z"
     },
     "21a6ec5be916c379f79d26964b625ea9e89456d8fd2811b231595e3641360db3": {
       "method": "http",
-      "attempts": 1,
+      "attempts": 2,
       "failures": 0,
-      "last_attempt": "2026-12-13T15:11:32.220999799Z",
-      "last_seen": "2026-12-13T15:11:32.220999799Z"
+      "last_attempt": "2026-12-13T15:17:42.354749755Z",
+      "last_seen": "2026-12-13T15:17:42.354749755Z"
     },
     "2c6b1454d6c9c2df99329fd0a97084e62b9066aeb970df82e2697063740cd718": {
       "method": "http",
-      "attempts": 1,
+      "attempts": 2,
       "failures": 0,
-      "last_attempt": "2026-12-13T15:11:49.371001198Z",
-      "last_seen": "2026-12-13T15:11:49.371001198Z"
+      "last_attempt": "2026-12-13T15:18:08.487364806Z",
+      "last_seen": "2026-12-13T15:18:08.487364806Z"
     },
     "2de7a7a2f5bcab0605695e9ccaa83b2f0d3ff3500cb2cf3acb7bd3e4ef44309f": {
       "method": "http",
-      "attempts": 1,
+      "attempts": 2,
       "failures": 0,
-      "last_attempt": "2026-12-13T15:11:35.421605749Z",
-      "last_seen": "2026-12-13T15:11:35.421605749Z"
+      "last_attempt": "2026-12-13T15:17:46.711829102Z",
+      "last_seen": "2026-12-13T15:17:46.711829102Z"
     },
     "2e704767775667bc5bfcb6d9bd785bae3896cd0ec991ef8693228aa9fea00f85": {
       "method": "http",
-      "attempts": 1,
+      "attempts": 2,
       "failures": 0,
-      "last_attempt": "2026-12-13T15:12:05.857032132Z",
-      "last_seen": "2026-12-13T15:12:05.857032132Z"
+      "last_attempt": "2026-12-13T15:18:24.850524392Z",
+      "last_seen": "2026-12-13T15:18:24.850524392Z"
     },
     "2e7b385b2c05cdada2ba8d1e04ecfae2e9fee3a5d4a7e310c0392053369d51af": {
       "method": "http",
-      "attempts": 1,
+      "attempts": 2,
       "failures": 0,
-      "last_attempt": "2026-12-13T15:11:46.268876276Z",
-      "last_seen": "2026-12-13T15:11:46.268876276Z"
+      "last_attempt": "2026-12-13T15:18:04.438468337Z",
+      "last_seen": "2026-12-13T15:18:04.438468337Z"
     },
     "31e593f877bb43b461018426f25c2aa5892453c2d4c186b963f1d692e5cb7e36": {
       "method": "http",
-      "attempts": 1,
+      "attempts": 2,
       "failures": 0,
-      "last_attempt": "2026-12-13T15:11:41.530964024Z",
-      "last_seen": "2026-12-13T15:11:41.530964024Z"
+      "last_attempt": "2026-12-13T15:17:57.105607718Z",
+      "last_seen": "2026-12-13T15:17:57.105607718Z"
     },
     "3240ed185883d69bc8b91598f2cd1a967a7e61155520394a0c9ed7da528adcc0": {
       "method": "http",
-      "attempts": 1,
+      "attempts": 2,
       "failures": 0,
-      "last_attempt": "2026-12-13T15:11:29.50812244Z",
-      "last_seen": "2026-12-13T15:11:29.50812244Z"
+      "last_attempt": "2026-12-13T15:17:27.149709386Z",
+      "last_seen": "2026-12-13T15:17:27.149709386Z"
     },
     "327d9fcd55a71dea526d08e364d7221573f1bc6b333aa77c73ffdf8e04bc0991": {
       "method": "ja4",
@@ -13507,24 +13507,24 @@
     },
     "33bd53bdb9121deceed83373b38c94a9284697794ce410485a1a775435b1c154": {
       "method": "http",
-      "attempts": 1,
+      "attempts": 2,
       "failures": 0,
-      "last_attempt": "2026-12-13T15:11:31.541961821Z",
-      "last_seen": "2026-12-13T15:11:31.541961821Z"
+      "last_attempt": "2026-12-13T15:17:30.13944523Z",
+      "last_seen": "2026-12-13T15:17:30.13944523Z"
     },
     "354936bda710c6b6181108ea30bfeb2aeed417c3b66c2822f39a32aaed4c0fee": {
       "method": "http",
-      "attempts": 1,
+      "attempts": 2,
       "failures": 0,
-      "last_attempt": "2026-12-13T15:11:56.016924929Z",
-      "last_seen": "2026-12-13T15:11:56.016924929Z"
+      "last_attempt": "2026-12-13T15:18:16.578863299Z",
+      "last_seen": "2026-12-13T15:18:16.578863299Z"
     },
     "36b893bb4a12a5a49b9c6040b7d62cc3cabe8f20022e27b61e8165074b169f1b": {
       "method": "http",
-      "attempts": 1,
+      "attempts": 2,
       "failures": 0,
-      "last_attempt": "2026-12-13T15:11:53.971651504Z",
-      "last_seen": "2026-12-13T15:11:53.971651504Z"
+      "last_attempt": "2026-12-13T15:18:14.074748587Z",
+      "last_seen": "2026-12-13T15:18:14.074748587Z"
     },
     "36c632c6323fb9a8dad007ff9bc8dad2e78f3b442a25290a75548b6346da0810": {
       "method": "ja4",
@@ -13542,31 +13542,31 @@
     },
     "3b7f2de3a138e772bd16067cf1780107abaf901e9357482cbf08b6cba9300c26": {
       "method": "http",
-      "attempts": 1,
+      "attempts": 2,
       "failures": 0,
-      "last_attempt": "2026-12-13T15:11:37.700333911Z",
-      "last_seen": "2026-12-13T15:11:37.700333911Z"
+      "last_attempt": "2026-12-13T15:17:52.25902143Z",
+      "last_seen": "2026-12-13T15:17:52.25902143Z"
     },
     "3c2bd10a8d6eaadb85c2f4cffb1645adb36faf925eece8142ef8bb57ac5eba17": {
       "method": "http",
-      "attempts": 1,
+      "attempts": 2,
       "failures": 0,
-      "last_attempt": "2026-12-13T15:11:33.545760453Z",
-      "last_seen": "2026-12-13T15:11:33.545760453Z"
+      "last_attempt": "2026-12-13T15:17:44.506570855Z",
+      "last_seen": "2026-12-13T15:17:44.506570855Z"
     },
     "43f6e91b280c1bb4a8850b00da13cad8728cdd8a989c48a8f5cea7795c27367e": {
       "method": "http",
-      "attempts": 1,
+      "attempts": 2,
       "failures": 0,
-      "last_attempt": "2026-12-13T15:12:15.424387326Z",
-      "last_seen": "2026-12-13T15:12:15.424387326Z"
+      "last_attempt": "2026-12-13T15:18:37.780250844Z",
+      "last_seen": "2026-12-13T15:18:37.780250844Z"
     },
     "44e862ff84bb33ce3e1d43e142cbf56e71948a548633e37d9e36219f1cac7523": {
       "method": "http",
-      "attempts": 1,
+      "attempts": 2,
       "failures": 0,
-      "last_attempt": "2026-12-13T15:12:11.588183254Z",
-      "last_seen": "2026-12-13T15:12:11.588183254Z"
+      "last_attempt": "2026-12-13T15:18:33.352987056Z",
+      "last_seen": "2026-12-13T15:18:33.352987056Z"
     },
     "454a7c36973c53789b593f22adfa6516fc33ddab583db29bdc20c076618e9dbe": {
       "method": "ja4",
@@ -13577,10 +13577,10 @@
     },
     "4b98190f7f91ae2220aa1edfbd9206b32d3ac8d5292407b6300e8c7e97e68d59": {
       "method": "http",
-      "attempts": 1,
+      "attempts": 2,
       "failures": 0,
-      "last_attempt": "2026-12-13T15:11:52.494304517Z",
-      "last_seen": "2026-12-13T15:11:52.494304517Z"
+      "last_attempt": "2026-12-13T15:18:12.7139441Z",
+      "last_seen": "2026-12-13T15:18:12.7139441Z"
     },
     "4bc27d17064fb30d2302ccd14c1e990fa8403750a65f7b6bded437b5bb3b42bd": {
       "method": "http",
@@ -13600,24 +13600,24 @@
     },
     "4c67cf659ca71700c4f20f4b46e2925f078b7544bf256f732bdfc2dc2be80873": {
       "method": "http",
-      "attempts": 1,
+      "attempts": 2,
       "failures": 0,
-      "last_attempt": "2026-12-13T15:11:27.278222468Z",
-      "last_seen": "2026-12-13T15:11:27.278222468Z"
+      "last_attempt": "2026-12-13T15:17:23.895514743Z",
+      "last_seen": "2026-12-13T15:17:23.895514743Z"
     },
     "4dfc213550f30922246f41fa9ff32c41bdb4fb74cd15aeda959868362b3bcaa6": {
       "method": "http",
-      "attempts": 1,
+      "attempts": 2,
       "failures": 0,
-      "last_attempt": "2026-12-13T15:12:12.400433616Z",
-      "last_seen": "2026-12-13T15:12:12.400433616Z"
+      "last_attempt": "2026-12-13T15:18:34.288464621Z",
+      "last_seen": "2026-12-13T15:18:34.288464621Z"
     },
     "4e2c5bb588e7553a28b54d01fe5ed752f293f9e125e06ff8fc82a6cec06b26f7": {
       "method": "http",
-      "attempts": 1,
+      "attempts": 2,
       "failures": 0,
-      "last_attempt": "2026-12-13T15:11:40.216529952Z",
-      "last_seen": "2026-12-13T15:11:40.216529952Z"
+      "last_attempt": "2026-12-13T15:17:55.182591883Z",
+      "last_seen": "2026-12-13T15:17:55.182591883Z"
     },
     "5106b7a49255fa9a709036330ca5a9e276cbe5aef0df7d54be8c41c2552f958c": {
       "method": "ja4",
@@ -13628,24 +13628,24 @@
     },
     "61501c9918dfd0618992080f681191d1d4e78ac507b3be68c92ca656e270409c": {
       "method": "http",
-      "attempts": 1,
+      "attempts": 2,
       "failures": 0,
-      "last_attempt": "2026-12-13T15:11:44.298678592Z",
-      "last_seen": "2026-12-13T15:11:44.298678592Z"
+      "last_attempt": "2026-12-13T15:18:01.345376411Z",
+      "last_seen": "2026-12-13T15:18:01.345376411Z"
     },
     "634767cc13efb888d8cf15b4a13f493e78fb60a5328e5ed7aa66c70e21a8fe43": {
       "method": "http",
-      "attempts": 1,
+      "attempts": 2,
       "failures": 0,
-      "last_attempt": "2026-12-13T15:11:42.628334152Z",
-      "last_seen": "2026-12-13T15:11:42.628334152Z"
+      "last_attempt": "2026-12-13T15:17:58.342934043Z",
+      "last_seen": "2026-12-13T15:17:58.342934043Z"
     },
     "65ea7e43be60fdfc55a0b5a9ae1973d0708478058e17edcbb5a7a4d355cb713a": {
       "method": "http",
-      "attempts": 1,
+      "attempts": 2,
       "failures": 0,
-      "last_attempt": "2026-12-13T15:11:47.136360241Z",
-      "last_seen": "2026-12-13T15:11:47.136360241Z"
+      "last_attempt": "2026-12-13T15:18:05.797028591Z",
+      "last_seen": "2026-12-13T15:18:05.797028591Z"
     },
     "662cb40540c1b9d7c372e6c34c420841cdf6520e54988ab1ce8e599b5f882d26": {
       "method": "ja4",
@@ -13663,31 +13663,31 @@
     },
     "6ee99a3332b2864a9e9ce30a7a1c3c5a9329fdfb1d967ea4bdde8beaa9f80fdc": {
       "method": "http",
-      "attempts": 1,
+      "attempts": 2,
       "failures": 0,
-      "last_attempt": "2026-12-13T15:11:45.146208787Z",
-      "last_seen": "2026-12-13T15:11:45.146208787Z"
+      "last_attempt": "2026-12-13T15:18:02.785406628Z",
+      "last_seen": "2026-12-13T15:18:02.785406628Z"
     },
     "72420b4becc42d7f8a228341aa807ae79548fac165990ada7f12f644bb3114ee": {
       "method": "http",
-      "attempts": 1,
+      "attempts": 2,
       "failures": 0,
-      "last_attempt": "2026-12-13T15:11:44.568312426Z",
-      "last_seen": "2026-12-13T15:11:44.568312426Z"
+      "last_attempt": "2026-12-13T15:18:02.031466906Z",
+      "last_seen": "2026-12-13T15:18:02.031466906Z"
     },
     "754709e746695a4d9cc8870da8beb02f8f36d33a32c21b8d9bc6ed1861781b57": {
       "method": "http",
-      "attempts": 1,
+      "attempts": 2,
       "failures": 0,
-      "last_attempt": "2026-12-13T15:12:12.841509027Z",
-      "last_seen": "2026-12-13T15:12:12.841509027Z"
+      "last_attempt": "2026-12-13T15:18:34.830199886Z",
+      "last_seen": "2026-12-13T15:18:34.830199886Z"
     },
     "75ece9c20992116bf3d344ccdfada3b1af912c43c560a1107b4d573c67032551": {
       "method": "http",
-      "attempts": 1,
+      "attempts": 2,
       "failures": 0,
-      "last_attempt": "2026-12-13T15:11:40.971944559Z",
-      "last_seen": "2026-12-13T15:11:40.971944559Z"
+      "last_attempt": "2026-12-13T15:17:56.436138903Z",
+      "last_seen": "2026-12-13T15:17:56.436138903Z"
     },
     "7ce08d79d916157dceab616658b6789633efea27c9d5d8bf1a05a521234fc691": {
       "method": "ja4",
@@ -13705,10 +13705,10 @@
     },
     "809d5ea15c65ed5e7d259cb584eeb844aaa9491d5bb3d959f194ce86b722d1df": {
       "method": "http",
-      "attempts": 1,
+      "attempts": 2,
       "failures": 0,
-      "last_attempt": "2026-12-13T15:11:25.897127828Z",
-      "last_seen": "2026-12-13T15:11:25.897127828Z"
+      "last_attempt": "2026-12-13T15:17:22.700010402Z",
+      "last_seen": "2026-12-13T15:17:22.700010402Z"
     },
     "82fe289fe466dcc1d4f71a60b5a7fb88a90a6df5cf719a456eac5a721e5f3552": {
       "method": "ja4",
@@ -13728,17 +13728,17 @@
     },
     "8d0200447b8151729a21c35a6e28eb4b1a139d31e7c5b332e71dee48a65a5468": {
       "method": "http",
-      "attempts": 1,
+      "attempts": 2,
       "failures": 0,
-      "last_attempt": "2026-12-13T15:12:01.147191244Z",
-      "last_seen": "2026-12-13T15:12:01.147191244Z"
+      "last_attempt": "2026-12-13T15:18:21.258662507Z",
+      "last_seen": "2026-12-13T15:18:21.258662507Z"
     },
     "904558a4917623f384df76740b15e824fa767d04046164cd9a659cf0ba41a55a": {
       "method": "http",
-      "attempts": 1,
+      "attempts": 2,
       "failures": 0,
-      "last_attempt": "2026-12-13T15:11:45.594877669Z",
-      "last_seen": "2026-12-13T15:11:45.594877669Z"
+      "last_attempt": "2026-12-13T15:18:03.420717486Z",
+      "last_seen": "2026-12-13T15:18:03.420717486Z"
     },
     "9140d78b9e07b47cb465e9353e6f0ff7b69605271df802051c8ae919c48e7c78": {
       "method": "ja4",
@@ -13756,38 +13756,38 @@
     },
     "9383ff8e5d104f1ef5d32a7455a7579ddfd0016f4cb72c638978105e7817c633": {
       "method": "http",
-      "attempts": 1,
+      "attempts": 2,
       "failures": 0,
-      "last_attempt": "2026-12-13T15:12:06.584358795Z",
-      "last_seen": "2026-12-13T15:12:06.584358795Z"
+      "last_attempt": "2026-12-13T15:18:25.642851137Z",
+      "last_seen": "2026-12-13T15:18:25.642851137Z"
     },
     "963e36c89790959309116a1e9ea0dfcb84d750c13707cf6a310fbe6df4bd7ef5": {
       "method": "http",
-      "attempts": 1,
+      "attempts": 2,
       "failures": 0,
-      "last_attempt": "2026-12-13T15:12:14.133875161Z",
-      "last_seen": "2026-12-13T15:12:14.133875161Z"
+      "last_attempt": "2026-12-13T15:18:36.5349276Z",
+      "last_seen": "2026-12-13T15:18:36.5349276Z"
     },
     "988cbce51359862b259424e89491230cc44074a074503b84a633275dcf93d7ca": {
       "method": "http",
-      "attempts": 1,
+      "attempts": 2,
       "failures": 0,
-      "last_attempt": "2026-12-13T15:11:34.516828155Z",
-      "last_seen": "2026-12-13T15:11:34.516828155Z"
+      "last_attempt": "2026-12-13T15:17:45.262948436Z",
+      "last_seen": "2026-12-13T15:17:45.262948436Z"
     },
     "9a6b1f541863c73a100069b94f8966ab1785810440d1dd49441ab7122da36725": {
       "method": "http",
-      "attempts": 1,
+      "attempts": 2,
       "failures": 0,
-      "last_attempt": "2026-12-13T15:11:43.310916603Z",
-      "last_seen": "2026-12-13T15:11:43.310916603Z"
+      "last_attempt": "2026-12-13T15:17:59.552551532Z",
+      "last_seen": "2026-12-13T15:17:59.552551532Z"
     },
     "9cb7f59f258455c9c85906362f50d0f5230787ea0897872e6c409ff7a25c75f9": {
       "method": "http",
-      "attempts": 1,
+      "attempts": 2,
       "failures": 0,
-      "last_attempt": "2026-12-13T15:11:57.671268638Z",
-      "last_seen": "2026-12-13T15:11:57.671268638Z"
+      "last_attempt": "2026-12-13T15:18:17.606862273Z",
+      "last_seen": "2026-12-13T15:18:17.606862273Z"
     },
     "9d2115376ad599354957953db094d16a1a7c91351aeca303949622ba8dad699f": {
       "method": "ja4",
@@ -13798,10 +13798,10 @@
     },
     "a2a8be579621ccf26cee5f3d47f2711b702ce98f832e12e8687045382f26d71d": {
       "method": "http",
-      "attempts": 1,
+      "attempts": 2,
       "failures": 0,
-      "last_attempt": "2026-12-13T15:11:28.756040562Z",
-      "last_seen": "2026-12-13T15:11:28.756040562Z"
+      "last_attempt": "2026-12-13T15:17:25.830215396Z",
+      "last_seen": "2026-12-13T15:17:25.830215396Z"
     },
     "a5eee68710f2c583a00c23fe0856695168e07953f69463be79a2513c66036d36": {
       "method": "ja4",
@@ -13812,10 +13812,10 @@
     },
     "a80757e07f74899214816542f6624c68ac1fb11c85379e1b60cc3320fefaadd8": {
       "method": "http",
-      "attempts": 1,
+      "attempts": 2,
       "failures": 0,
-      "last_attempt": "2026-12-13T15:11:50.667023234Z",
-      "last_seen": "2026-12-13T15:11:50.667023234Z"
+      "last_attempt": "2026-12-13T15:18:10.019303057Z",
+      "last_seen": "2026-12-13T15:18:10.019303057Z"
     },
     "ad775f49f82b55a05254a5b21a3a33247b0287fc8f889992a28447ede9f7a144": {
       "method": "ja4",
@@ -13826,10 +13826,10 @@
     },
     "ae676bab17c7c3d6c14dea264137efeb35977c5610a013a56514c73d98d0057d": {
       "method": "http",
-      "attempts": 1,
+      "attempts": 2,
       "failures": 0,
-      "last_attempt": "2026-12-13T15:11:30.883203925Z",
-      "last_seen": "2026-12-13T15:11:30.883203925Z"
+      "last_attempt": "2026-12-13T15:17:29.361132625Z",
+      "last_seen": "2026-12-13T15:17:29.361132625Z"
     },
     "b1bd2c9b3e3412ede09e82ae7e6312eded85fc61286b1d088890f6d667a94fd7": {
       "method": "ja4",
@@ -13840,87 +13840,87 @@
     },
     "b218e0c78e61b75c66bd0bda2e1a9907ca24c10e37a3cb1dccad14d186a415ab": {
       "method": "http",
-      "attempts": 1,
+      "attempts": 2,
       "failures": 0,
-      "last_attempt": "2026-12-13T15:11:50.943076717Z",
-      "last_seen": "2026-12-13T15:11:50.943076717Z"
+      "last_attempt": "2026-12-13T15:18:10.891526171Z",
+      "last_seen": "2026-12-13T15:18:10.891526171Z"
     },
     "b5f972f361bdac76f32104a44f2493aa91c054d6fbe195a75b24d875c143bbaf": {
       "method": "http",
-      "attempts": 1,
+      "attempts": 2,
       "failures": 0,
-      "last_attempt": "2026-12-13T15:11:43.566183902Z",
-      "last_seen": "2026-12-13T15:11:43.566183902Z"
+      "last_attempt": "2026-12-13T15:18:00.148259094Z",
+      "last_seen": "2026-12-13T15:18:00.148259094Z"
     },
     "b8ac4272d7ec42c10d41ad138fb6edb7b2b2a9c1f030804c79227f69a70b2c38": {
       "method": "http",
-      "attempts": 1,
+      "attempts": 2,
       "failures": 0,
-      "last_attempt": "2026-12-13T15:11:43.816503189Z",
-      "last_seen": "2026-12-13T15:11:43.816503189Z"
+      "last_attempt": "2026-12-13T15:18:00.750612092Z",
+      "last_seen": "2026-12-13T15:18:00.750612092Z"
     },
     "b955122922f1d1abfc8338d94df9c2b358914397b44fe5b4da48e488a6288a77": {
       "method": "http",
-      "attempts": 1,
+      "attempts": 2,
       "failures": 0,
-      "last_attempt": "2026-12-13T15:11:49.485802462Z",
-      "last_seen": "2026-12-13T15:11:49.485802462Z"
+      "last_attempt": "2026-12-13T15:18:08.977279564Z",
+      "last_seen": "2026-12-13T15:18:08.977279564Z"
     },
     "b9e89c47e80fddd7eece2ab5ac8589b84e64a8c672c83939fafe6246b8edb938": {
       "method": "http",
-      "attempts": 1,
+      "attempts": 2,
       "failures": 0,
-      "last_attempt": "2026-12-13T15:12:04.264414775Z",
-      "last_seen": "2026-12-13T15:12:04.264414775Z"
+      "last_attempt": "2026-12-13T15:18:23.275030893Z",
+      "last_seen": "2026-12-13T15:18:23.275030893Z"
     },
     "ba0dd1c724ea8f8cc8af0a05ea658d66012eabe6bde9a6d92397af9f0162c998": {
       "method": "http",
-      "attempts": 1,
+      "attempts": 2,
       "failures": 0,
-      "last_attempt": "2026-12-13T15:12:11.941388031Z",
-      "last_seen": "2026-12-13T15:12:11.941388031Z"
+      "last_attempt": "2026-12-13T15:18:33.765929804Z",
+      "last_seen": "2026-12-13T15:18:33.765929804Z"
     },
     "bdf9a38aef55e500edd5ee67613a6d8ad74ede96e737dc1fc9c08ba4bc2add01": {
       "method": "http",
-      "attempts": 1,
+      "attempts": 2,
       "failures": 0,
-      "last_attempt": "2026-12-13T15:11:39.7607968Z",
-      "last_seen": "2026-12-13T15:11:39.7607968Z"
+      "last_attempt": "2026-12-13T15:17:54.566476007Z",
+      "last_seen": "2026-12-13T15:17:54.566476007Z"
     },
     "c3f24054acb47040bd23f5a3ac7c5b63316f3bc513aed03c2826c19d7c320683": {
       "method": "http",
-      "attempts": 1,
+      "attempts": 2,
       "failures": 0,
-      "last_attempt": "2026-12-13T15:11:32.902781309Z",
-      "last_seen": "2026-12-13T15:11:32.902781309Z"
+      "last_attempt": "2026-12-13T15:17:43.353687622Z",
+      "last_seen": "2026-12-13T15:17:43.353687622Z"
     },
     "c73a6742c2cfb2061a713cdefbc7258a3f3c6147181c296970d85ff9790f7565": {
       "method": "http",
-      "attempts": 1,
+      "attempts": 2,
       "failures": 0,
-      "last_attempt": "2026-12-13T15:11:45.826578879Z",
-      "last_seen": "2026-12-13T15:11:45.826578879Z"
+      "last_attempt": "2026-12-13T15:18:03.748979093Z",
+      "last_seen": "2026-12-13T15:18:03.748979093Z"
     },
     "c9e260814e66b368a0bcd23054cc82fd41c465e84fc7c001aa9cb13f61373a44": {
       "method": "http",
-      "attempts": 1,
+      "attempts": 2,
       "failures": 0,
-      "last_attempt": "2026-12-13T15:12:08.139733488Z",
-      "last_seen": "2026-12-13T15:12:08.139733488Z"
+      "last_attempt": "2026-12-13T15:18:30.108718042Z",
+      "last_seen": "2026-12-13T15:18:30.108718042Z"
     },
     "ced5b3bf4a39860b5b960aef84a893d3fc97f6ea32cd44dea880e1761b193c78": {
       "method": "http",
-      "attempts": 1,
+      "attempts": 2,
       "failures": 0,
-      "last_attempt": "2026-12-13T15:11:59.80253903Z",
-      "last_seen": "2026-12-13T15:11:59.80253903Z"
+      "last_attempt": "2026-12-13T15:18:20.168067913Z",
+      "last_seen": "2026-12-13T15:18:20.168067913Z"
     },
     "d3085a45606be849b3b078ceadca8f291e87e3b0993a4273c50b391ef1e85905": {
       "method": "http",
-      "attempts": 1,
+      "attempts": 2,
       "failures": 0,
-      "last_attempt": "2026-12-13T15:12:10.436982732Z",
-      "last_seen": "2026-12-13T15:12:10.436982732Z"
+      "last_attempt": "2026-12-13T15:18:31.949039384Z",
+      "last_seen": "2026-12-13T15:18:31.949039384Z"
     },
     "da30645137037f0052cd70ab3b09df0b31abc0303db9422eaa375a651d60b969": {
       "method": "ja4",
@@ -13933,10 +13933,10 @@
     },
     "decf00548becded0c7e8675e2ef3ea042169e71d66d7cbede060e28b1c4fa135": {
       "method": "http",
-      "attempts": 1,
+      "attempts": 2,
       "failures": 0,
-      "last_attempt": "2026-12-13T15:11:46.486783866Z",
-      "last_seen": "2026-12-13T15:11:46.486783866Z"
+      "last_attempt": "2026-12-13T15:18:05.151171117Z",
+      "last_seen": "2026-12-13T15:18:05.151171117Z"
     },
     "e871d237e1d096bdf8d1e7392113605cb83954461a176304f482131c892b23ee": {
       "method": "http",
@@ -13947,17 +13947,17 @@
     },
     "e905cdda43e51be50f0679baa81623279919dcb2621648d44e344427f210c6c1": {
       "method": "http",
-      "attempts": 1,
+      "attempts": 2,
       "failures": 0,
-      "last_attempt": "2026-12-13T15:12:07.534234512Z",
-      "last_seen": "2026-12-13T15:12:07.534234512Z"
+      "last_attempt": "2026-12-13T15:18:26.723801035Z",
+      "last_seen": "2026-12-13T15:18:26.723801035Z"
     },
     "e9fb5a19d5c4ac3126617c355a088e1b722cb7ead81f104504c3b4442c619864": {
       "method": "http",
-      "attempts": 1,
+      "attempts": 2,
       "failures": 0,
-      "last_attempt": "2026-12-13T15:11:48.578223634Z",
-      "last_seen": "2026-12-13T15:11:48.578223634Z"
+      "last_attempt": "2026-12-13T15:18:07.521960586Z",
+      "last_seen": "2026-12-13T15:18:07.521960586Z"
     },
     "f059aa0bec0fcff542c012f46dc4d2b536ada0d97a5dbf638d89b037c1d4f117": {
       "method": "http",
@@ -13979,10 +13979,10 @@
     },
     "f7a5e175b1a0ed21ec3be5483d9fdf86e6cae528a8f6ff067595c3d0236e54be": {
       "method": "http",
-      "attempts": 1,
+      "attempts": 2,
       "failures": 0,
-      "last_attempt": "2026-12-13T15:11:40.480921446Z",
-      "last_seen": "2026-12-13T15:11:40.480921446Z"
+      "last_attempt": "2026-12-13T15:17:55.806228265Z",
+      "last_seen": "2026-12-13T15:17:55.806228265Z"
     },
     "f98c084d9a577b76f6115a4a20cf20e03199150a7b05d6410cb7e50e321bff35": {
       "method": "ja4",
@@ -13993,10 +13993,10 @@
     },
     "fba6f37f15fe62d09b52c6aaa39bf45072ece0c6b192321b956ce30768bac23a": {
       "method": "http",
-      "attempts": 1,
+      "attempts": 2,
       "failures": 0,
-      "last_attempt": "2026-12-13T15:11:39.164191243Z",
-      "last_seen": "2026-12-13T15:11:39.164191243Z"
+      "last_attempt": "2026-12-13T15:17:53.885957526Z",
+      "last_seen": "2026-12-13T15:17:53.885957526Z"
     },
     "febd06523a430fe3e25a5d9a1e94889883bf8e8347c1c61f43c8160cda8b3163": {
       "method": "ja4",
@@ -14007,10 +14007,10 @@
     },
     "ff48385701571817da31ffe457fa0cdf59d673cfdb06b5933a50cda30d9a1ec8": {
       "method": "http",
-      "attempts": 1,
+      "attempts": 2,
       "failures": 0,
-      "last_attempt": "2026-12-13T15:11:42.133039034Z",
-      "last_seen": "2026-12-13T15:11:42.133039034Z"
+      "last_attempt": "2026-12-13T15:17:57.784364083Z",
+      "last_seen": "2026-12-13T15:17:57.784364083Z"
     }
   },
   "host_retry_after": {
