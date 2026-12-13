@@ -55,6 +55,18 @@ jobs:
           tar -xzf "$RUNNER_TEMP/notify-slack.tar.gz" -C "$RUNNER_TEMP/notify-slack" notify_slack
           chmod +x "$RUNNER_TEMP/notify-slack/notify_slack"
           echo "$RUNNER_TEMP/notify-slack" >> "$GITHUB_PATH"
+      - name: 非公開のフィードを足す
+        # URLにトークンを含むフィード（はてなの購読リストなど）は公開リポジトリに置かず、Secretから実行時に足す。
+        shell: bash
+        env:
+          HATENA_ANTENNA_FEED_URL: ${{ secrets.HATENA_ANTENNA_FEED_URL }}
+        run: |
+          [[ -n "$HATENA_ANTENNA_FEED_URL" ]] || exit 0
+          # エラー文に正規化後のURLが出ても読めないよう、トークンの部分も伏せる。
+          token=$(sed -n 's/.*[?&]token=\([^&]*\).*/\1/p' <<<"$HATENA_ANTENNA_FEED_URL")
+          [[ -z "$token" ]] || echo "::add-mask::$token"
+          jq --arg url "$HATENA_ANTENNA_FEED_URL" '. + [{name: "はてな購読リスト", url: $url, mode: "select"}]' feeds.json >"$RUNNER_TEMP/feeds.json"
+          mv "$RUNNER_TEMP/feeds.json" feeds.json
       - name: RSSを処理
         shell: bash
         run: |
