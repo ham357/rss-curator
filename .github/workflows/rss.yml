@@ -1,7 +1,7 @@
 name: RSSの選別とSlack投稿
 on:
   schedule:
-    # 毎時37分（UTC/JST共通）。scheduleの遅延・欠落に備えて確認機会を増やす。
+    # 毎時37分（UTC/JST共通）。scheduleの遅延・欠落に備えて確認機会を増やす。forkでは、このファイルの変更をpushするとscheduleが登録し直される。
     - cron: '37 * * * *'
   workflow_dispatch:
     inputs:
