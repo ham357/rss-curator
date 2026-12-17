@@ -2959,6 +2959,7 @@
     "4343f1fde4d9d592b919b27e061ed638f6adf865f4b0d0c19d8c00f4f6fd7ae1": "2026-11-21T02:48:37.06376278Z",
     "434916944a948fdd747b9944557d2a243ab78a5932fdfe1f7d19a970b7e20394": "2026-10-17T05:32:20.453037165Z",
     "434f5e97fcb127bc695f7a007879974af1a05967efa19535841f9253cf6d0ac1": "2026-12-13T15:11:30.871512823Z",
+    "4352395627d74222ded56645799f4a8d047bab0a63295aab55f67b73a5cc3bf6": "2026-12-17T01:36:05.33925333Z",
     "4358986f7f7c85eb0d785b7d2e1f07150eedaa00e47a2c99f33754a6d17fa2ad": "2026-10-17T05:32:11.048867893Z",
     "435c775910cd1a2abf606b8a8668f7b9407156356a73c19143269db84f74424e": "2026-11-08T03:32:16.835485483Z",
     "435eb124b0d7cf2c698bdc38f58ee25886ae001ae34a366b0a521d7f0a790448": "2026-12-15T02:45:49.88167618Z",
@@ -12264,6 +12265,7 @@
     "428f23fa14249f4c2f1b3a06f01b78abd007f85e582a5466c9b99ad4b1ca15cf": "5fac02a7030911abaa584ea3765cdc187850cc3e807b8aade931c246feff7f1c",
     "428fc34fe44b68388672da2be535bdc255fdb1fc48d70c3838442a3181c676f6": "95f43695900edc268d75771baa90cec23a77aa61799ddf3c152bd9be3b48505c",
     "42e3253ec9e531e3ea42e8b619b9f8b9935df79a1f8c9de66be3e5e0e81ca75c": "42e3253ec9e531e3ea42e8b619b9f8b9935df79a1f8c9de66be3e5e0e81ca75c",
+    "4352395627d74222ded56645799f4a8d047bab0a63295aab55f67b73a5cc3bf6": "4352395627d74222ded56645799f4a8d047bab0a63295aab55f67b73a5cc3bf6",
     "435eb124b0d7cf2c698bdc38f58ee25886ae001ae34a366b0a521d7f0a790448": "435eb124b0d7cf2c698bdc38f58ee25886ae001ae34a366b0a521d7f0a790448",
     "4366e59fd72301922b2c077c08a71ccd6b37df948d2df5a0ddb707c4f6904e90": "4c977595eaa66847426e666321d8690800a1fcf2197fc8985452d3f774dd4e58",
     "436a98432f4c5339aa2e5d07e09c5edf8d2942d53bdc111e4768e24a02b8755d": "436a98432f4c5339aa2e5d07e09c5edf8d2942d53bdc111e4768e24a02b8755d",
@@ -13111,6 +13113,7 @@
     "969589678477cf1374dc43671910ad4f16b04c37228d77dfb48d31a3b5b4e7ae": "8dbea1cb0c1ace07a98b966acab58f232aca38c00838eef2ec1be005fc33c25c",
     "9699ab14008584a44146192435ae7da885a8cd5db22dfa942147298b29e872e9": "9699ab14008584a44146192435ae7da885a8cd5db22dfa942147298b29e872e9",
     "96a2b3d8e3efd48f430b1c5a7be1ad28806c588aadf690a15916787e9352d475": "96a2b3d8e3efd48f430b1c5a7be1ad28806c588aadf690a15916787e9352d475",
+    "96a87ae16e3fd36f1ea55c7dc3c66f5b03d87ed0af752077dd3179cf72707b70": "4352395627d74222ded56645799f4a8d047bab0a63295aab55f67b73a5cc3bf6",
     "96b540cd93d3c63d4280260bcdb5c762d2697a2e1e3cc29473159f81f7ceea1b": "4b8dbe31e7c660b9909c004756feffbd0ee27bceefb0350542f09fdd7ff08719",
     "96b86f4dbafdd38ea7f13fd327f1178f483a9964b7c861a3bbe12815d5348e3b": "96b86f4dbafdd38ea7f13fd327f1178f483a9964b7c861a3bbe12815d5348e3b",
     "96c3f364f6631cf882511d491b5046436d0bc51188c4d703322c2b010ccbab81": "46377df52764d6fd77d39f313bac4821bd2987e8fb4d2c9bf5b9d4d048590b1b",
@@ -14171,13 +14174,6 @@
       "next_attempt": "2026-12-16T21:06:05.540252244Z",
       "last_seen": "2026-12-16T20:06:05.540252244Z"
     },
-    "0f5fa25a38888520377ae3dd8ce7eca992e644bc60c4680a3dd62790037cbefd": {
-      "method": "ja4",
-      "attempts": 1,
-      "failures": 0,
-      "last_attempt": "2026-11-16T20:41:00.491103216Z",
-      "last_seen": "2026-11-16T20:41:00.491103216Z"
-    },
     "10878202550bbbf922d1872ab8ac87272ec1fb51ba1f61195752ed3c5f3ba59c": {
       "method": "ja4",
       "attempts": 1,
@@ -14237,13 +14233,6 @@
       "stopped": true,
       "stop_reason": "no_article_content"
     },
-    "1ba3b66f27ab6d28b39132531eacf35621a84bd530c6576171cf6cea3583d1d2": {
-      "method": "ja4",
-      "attempts": 1,
-      "failures": 0,
-      "last_attempt": "2026-11-16T23:15:19.54425002Z",
-      "last_seen": "2026-11-16T23:15:19.54425002Z"
-    },
     "27a87a9993868fd754c029b681dfecb0e4ae3db334907c4663c36a2cecbd8f0e": {
       "method": "http",
       "attempts": 1,
@@ -14252,13 +14241,6 @@
       "last_seen": "2026-12-15T02:45:57.543499644Z",
       "stopped": true,
       "stop_reason": "no_article_content"
-    },
-    "327d9fcd55a71dea526d08e364d7221573f1bc6b333aa77c73ffdf8e04bc0991": {
-      "method": "ja4",
-      "attempts": 1,
-      "failures": 0,
-      "last_attempt": "2026-11-16T20:41:03.611935723Z",
-      "last_seen": "2026-11-16T20:41:03.611935723Z"
     },
     "335e35067cf1e2f18e07bec2c5d81370d10dd71060e8ffa3dfece50538ae97ad": {
       "method": "http",
@@ -14275,20 +14257,6 @@
       "failures": 0,
       "last_attempt": "2026-11-17T22:38:30.484944963Z",
       "last_seen": "2026-11-17T22:38:30.484944963Z"
-    },
-    "383471d0680f934b7e62294d06547090db565f82e25f730b2ff48073f812d912": {
-      "method": "ja4",
-      "attempts": 1,
-      "failures": 0,
-      "last_attempt": "2026-11-16T20:40:59.112242788Z",
-      "last_seen": "2026-11-16T20:40:59.112242788Z"
-    },
-    "454a7c36973c53789b593f22adfa6516fc33ddab583db29bdc20c076618e9dbe": {
-      "method": "ja4",
-      "attempts": 1,
-      "failures": 0,
-      "last_attempt": "2026-11-16T20:41:02.095238818Z",
-      "last_seen": "2026-11-16T20:41:02.095238818Z"
     },
     "4bc27d17064fb30d2302ccd14c1e990fa8403750a65f7b6bded437b5bb3b42bd": {
       "method": "http",
@@ -14353,20 +14321,6 @@
       "last_seen": "2026-11-20T00:43:08.892033782Z",
       "stopped": true,
       "stop_reason": "no_article_content"
-    },
-    "85dc42a51c06fdf0bf7cb66b162719e5a4fa2acca6cd373a75c3f0250aabb8c8": {
-      "method": "ja4",
-      "attempts": 1,
-      "failures": 0,
-      "last_attempt": "2026-11-16T20:41:07.543791248Z",
-      "last_seen": "2026-11-16T20:41:07.543791248Z"
-    },
-    "9140d78b9e07b47cb465e9353e6f0ff7b69605271df802051c8ae919c48e7c78": {
-      "method": "ja4",
-      "attempts": 1,
-      "failures": 0,
-      "last_attempt": "2026-11-16T20:41:06.257485674Z",
-      "last_seen": "2026-11-16T20:41:06.257485674Z"
     },
     "9d2115376ad599354957953db094d16a1a7c91351aeca303949622ba8dad699f": {
       "method": "ja4",
@@ -14515,13 +14469,6 @@
       "stopped": true,
       "stop_reason": "no_article_content"
     },
-    "f98c084d9a577b76f6115a4a20cf20e03199150a7b05d6410cb7e50e321bff35": {
-      "method": "ja4",
-      "attempts": 1,
-      "failures": 0,
-      "last_attempt": "2026-11-16T20:41:04.892930635Z",
-      "last_seen": "2026-11-16T20:41:04.892930635Z"
-    },
     "febd06523a430fe3e25a5d9a1e94889883bf8e8347c1c61f43c8160cda8b3163": {
       "method": "ja4",
       "attempts": 1,
@@ -14529,9 +14476,5 @@
       "last_attempt": "2026-11-18T04:42:38.384645092Z",
       "last_seen": "2026-11-18T04:42:38.384645092Z"
     }
-  },
-  "host_retry_after": {
-    "020fc60f70bc09ef4f116995a4002989a77787fb5a78291dcba1664584f2fc95": "2026-12-16T21:06:05.540252244Z",
-    "191347bfe55d0ca9a574db77bc8648275ce258461450e793528e0cc6d2dcf8f5": "2026-12-16T21:06:05.540252244Z"
   }
 }
