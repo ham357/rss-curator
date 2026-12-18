@@ -65,3 +65,54 @@ func TestShellLinkPayload(t *testing.T) {
 		})
 	}
 }
+
+func TestShellMessagePost(t *testing.T) {
+	script, err := os.ReadFile("scripts/run.sh")
+	if err != nil {
+		t.Fatal(err)
+	}
+	start := strings.Index(string(script), "post_article() {")
+	end := strings.Index(string(script)[start:], "\nwhile IFS=") + start
+	for _, tc := range []struct {
+		name, response string
+		fail           bool
+	}{{"ok", `{"ok":true}`, false}, {"error", `{"ok":false,"error":"missing_scope"}`, true}} {
+		t.Run(tc.name, func(t *testing.T) {
+			dir := t.TempDir()
+			if err := os.MkdirAll(filepath.Join(dir, "output", "pending"), 0700); err != nil {
+				t.Fatal(err)
+			}
+			md := "# 記事のタイトル\n\n原文URL: https://example.com/a\n\n情報源: 例\nscore: 1.5\n\n- 要点\n"
+			if err := os.WriteFile(filepath.Join(dir, "output", "pending", "test.md"), []byte(md), 0600); err != nil {
+				t.Fatal(err)
+			}
+			mock := "#!/usr/bin/env bash\nprintf '%s\\n' \"$@\" > \"$TEST_ARGS\"\ncat > \"$TEST_BODY\"\necho '" + tc.response + "'\n"
+			if err := os.WriteFile(filepath.Join(dir, "curl"), []byte(mock), 0700); err != nil {
+				t.Fatal(err)
+			}
+			cmd := exec.Command("bash", "-c", "set -euo pipefail\n"+string(script)[start:end]+"\npost_article")
+			cmd.Env = append(os.Environ(), "PATH="+dir+":"+os.Getenv("PATH"), "SLACK_POST_MODE=message", "event=ready test", "id=test",
+				"work="+dir, "output="+filepath.Join(dir, "output"), "NOTIFY_SLACK_TOKEN=SECRET_TOKEN", "NOTIFY_SLACK_CHANNEL_ID=C1",
+				"TEST_ARGS="+filepath.Join(dir, "args"), "TEST_BODY="+filepath.Join(dir, "body"))
+			out, err := cmd.CombinedOutput()
+			if (err != nil) != tc.fail {
+				t.Fatalf("投稿結果が不正: %s %v", out, err)
+			}
+			if tc.fail && !strings.Contains(string(out), "missing_scope") {
+				t.Fatal("エラーコードが出力されていません", string(out))
+			}
+			args, _ := os.ReadFile(filepath.Join(dir, "args"))
+			if strings.Contains(string(args)+string(out), "SECRET_TOKEN") {
+				t.Fatal("トークンが引数か出力に含まれています")
+			}
+			if _, err := os.Stat(filepath.Join(dir, "slack-header")); !os.IsNotExist(err) {
+				t.Fatal("トークンのヘッダーファイルが残っています")
+			}
+			body, _ := os.ReadFile(filepath.Join(dir, "body"))
+			want := "**[記事のタイトル](https://example.com/a)**\n例 ・ score 1.5\n\n- 要点"
+			if !strings.Contains(string(body), `"type":"markdown"`) || !strings.Contains(string(body), strings.ReplaceAll(want, "\n", `\n`)) || !strings.Contains(string(body), `"unfurl_links":false`) {
+				t.Fatal("投稿本文が不正", string(body))
+			}
+		})
+	}
+}

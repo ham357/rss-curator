@@ -80,11 +80,63 @@ worker=$!
 exec 4>"$work/replies"
 exec 3<"$work/events"
 post_article() {
+  if [[ "${SLACK_POST_MODE:-snippet}" == message ]]; then
+    local text
+    if [[ "$event" == link\ * ]]; then
+      text=$(printf '%s' "$link_payload" | base64 --decode)
+    else
+      text=$(to_slack_markdown <"$output/pending/$id.md")
+    fi
+    # markdownブロックは12,000文字までなので、長すぎる要約だけ従来のスニペットで投稿する。
+    if (( ${#text} <= 11000 )); then
+      printf '%s' "$text" | post_message
+      return
+    fi
+  fi
   if [[ "$event" == link\ * ]]; then
     printf '%s' "$link_payload" | base64 --decode | notify_slack -c /dev/null -snippet -snippet-type text -filename "$id.txt"
   else
     notify_slack -c /dev/null -snippet -snippet-type markdown -filename "$id.md" <"$output/pending/$id.md"
   fi
+}
+# Goが書いた投稿本文（# タイトル、原文URL、情報源、score、要約）を、Slackで読みやすい形に並べ替える。
+to_slack_markdown() {
+  local line title="" url="" source="" score="" body="" in_header=1 meta
+  while IFS= read -r line || [[ -n "$line" ]]; do
+    if (( in_header )); then
+      case "$line" in
+        '# '*) [[ -z "$title" ]] && { title=${line#'# '}; continue; } ;;
+        '原文URL: '*) [[ -z "$url" ]] && { url=${line#'原文URL: '}; continue; } ;;
+        '情報源: '*) [[ -z "$source" ]] && { source=${line#'情報源: '}; continue; } ;;
+        'score: '*) [[ -z "$score" ]] && { score=${line#'score: '}; continue; } ;;
+        '') continue ;;
+      esac
+      in_header=0
+    fi
+    body+="$line"$'\n'
+  done
+  meta=""
+  [[ -n "$source" ]] && meta=$source
+  [[ -n "$score" ]] && meta+="${meta:+ ・ }score $score"
+  printf '**[%s](%s)**\n' "$title" "$url"
+  [[ -n "$meta" ]] && printf '%s\n' "$meta"
+  [[ -n "$body" ]] && printf '\n%s' "$body"
+  return 0
+}
+# chat.postMessageでmarkdownブロックとして投稿する。リンクのプレビューは展開しない。
+post_message() {
+  local text fallback header="$work/slack-header" response="$work/slack-response.json"
+  text=$(cat)
+  fallback=$(head -n 1 <<<"$text" | sed -e 's/^\*\*\[//' -e 's/\](.*$//')
+  printf 'Authorization: Bearer %s\n' "$NOTIFY_SLACK_TOKEN" >"$header"
+  jq -cn --arg ch "$NOTIFY_SLACK_CHANNEL_ID" --arg text "$text" --arg fb "$fallback" \
+    '{channel: $ch, text: $fb, unfurl_links: false, unfurl_media: false, blocks: [{type: "markdown", text: $text}]}' |
+    curl -sS --max-time 60 -H "@$header" -H 'Content-Type: application/json; charset=utf-8' \
+      --data-binary @- https://slack.com/api/chat.postMessage >"$response"
+  rm -f "$header"
+  jq -e '.ok == true' "$response" >/dev/null && return 0
+  jq -r '.error // "unknown_error"' "$response"
+  return 1
 }
 while IFS= read -r event <&3; do
   case "$event" in
@@ -106,7 +158,7 @@ while IFS= read -r event <&3; do
         echo "Slackへの投稿に失敗しました: $id (notify_slack exit=$slack_status)" >&2
         # 出力全文にはトークンや要約が含まれ得るため、既知のエラーコードだけを出す。
         while IFS= read -r line || [[ -n "$line" ]]; do
-          if [[ "$line" =~ (^|[^a-z_])(missing_scope|invalid_auth|not_authed|token_revoked|token_expired|account_inactive|not_in_channel|channel_not_found|no_permission|is_archived|invalid_arguments|invalid_snippet_type|file_uploads_disabled|file_upload_size_restricted|ratelimited|rate_limited|internal_error|fatal_error|request_timeout|service_unavailable|method_deprecated)([^a-z_]|$) ]]; then
+          if [[ "$line" =~ (^|[^a-z_])(missing_scope|invalid_auth|not_authed|token_revoked|token_expired|account_inactive|not_in_channel|channel_not_found|no_permission|is_archived|invalid_arguments|invalid_snippet_type|file_uploads_disabled|file_upload_size_restricted|ratelimited|rate_limited|internal_error|fatal_error|request_timeout|service_unavailable|method_deprecated|invalid_blocks|msg_too_long)([^a-z_]|$) ]]; then
             echo "Slack error: ${BASH_REMATCH[2]}" >&2
           fi
         done <"$work/slack.log"

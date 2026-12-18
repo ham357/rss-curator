@@ -35,6 +35,8 @@ jobs:
       SUMMARY_PROMPT_FILE: prompts/summary.md
       NOTIFY_SLACK_TOKEN: ${{ secrets.NOTIFY_SLACK_TOKEN }}
       NOTIFY_SLACK_CHANNEL_ID: ${{ secrets.NOTIFY_SLACK_CHANNEL_ID }}
+      # messageにするとchat.postMessageで本文を表示する（Slackアプリにchat:writeが要る）。既定は従来のスニペット。
+      SLACK_POST_MODE: ${{ vars.SLACK_POST_MODE || 'snippet' }}
       INTEREST_MODEL: ${{ vars.INTEREST_MODEL || 'gpt-6-luna' }}
       SUMMARY_MODEL: ${{ vars.SUMMARY_MODEL || 'gpt-6.1-terra' }}
       INTEREST_THRESHOLD: ${{ vars.INTEREST_THRESHOLD || '1.4' }}
