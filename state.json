@@ -14607,6 +14607,13 @@
       "stopped": true,
       "stop_reason": "no_article_content"
     },
+    "50bdfab9c9344decd59d63b6f4683edbf502afec9265a1b87cbe5bae9ed28ae9": {
+      "method": "http",
+      "attempts": 1,
+      "failures": 0,
+      "last_attempt": "2026-12-18T06:14:46.104943081Z",
+      "last_seen": "2026-12-18T06:14:46.104943081Z"
+    },
     "660d25a0ec2ae958bec6c358c0581085ff059929797336034b519044da5af7f7": {
       "method": "http",
       "attempts": 1,
