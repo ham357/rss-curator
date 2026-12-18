@@ -9,6 +9,10 @@ on:
         description: API・Slack・状態更新を行わず対象を列挙する
         type: boolean
         default: false
+      test_feed_url:
+        description: 要約の形を試す。指定したフィードの最新2記事を、状態を保存せずに要約してSlackへ投稿する
+        type: string
+        default: ''
 permissions:
   contents: read
 concurrency:
@@ -41,6 +45,7 @@ jobs:
       SUMMARY_MODEL: ${{ vars.SUMMARY_MODEL || 'gpt-6.1-terra' }}
       INTEREST_THRESHOLD: ${{ vars.INTEREST_THRESHOLD || '1.4' }}
       DRY_RUN: ${{ inputs.dry_run || false }}
+      TEST_FEED_URL: ${{ inputs.test_feed_url || '' }}
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-go@v7
@@ -72,7 +77,9 @@ jobs:
       - name: RSSを処理
         shell: bash
         run: |
-          if [[ "$DRY_RUN" == true ]]; then
+          if [[ -n "$TEST_FEED_URL" ]]; then
+            scripts/test_summary.sh "$TEST_FEED_URL"
+          elif [[ "$DRY_RUN" == true ]]; then
             scripts/run.sh --dry-run
           else
             scripts/run.sh
