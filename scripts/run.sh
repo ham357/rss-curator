@@ -89,7 +89,7 @@ post_article() {
     fi
     # markdownブロックは12,000文字までなので、長すぎる要約だけ従来のスニペットで投稿する。
     if (( ${#text} <= 11000 )); then
-      printf '%s' "$text" | post_message
+      post_with_thread "$text"
       return
     fi
   fi
@@ -123,14 +123,41 @@ to_slack_markdown() {
   [[ -n "$body" ]] && printf '\n%s' "$body"
   return 0
 }
+# 表面にはタイトル・ひとこと・As-is/To-beを出し、箇条書き・見るべきポイント・用語集はスレッドに書く。
+# 詳細の始まりは、最初の箇条書きか「見るべきポイント」「用語集」の見出しで判断する。
+post_with_thread() {
+  local text=$1 surface="" detail="" line in_detail=0 ts
+  while IFS= read -r line || [[ -n "$line" ]]; do
+    if (( ! in_detail )) && [[ "$line" =~ ^(-\ |\*\*見るべきポイント\*\*|\*\*用語集\*\*) ]]; then
+      in_detail=1
+    fi
+    if (( in_detail )); then detail+="$line"$'\n'; else surface+="$line"$'\n'; fi
+  done <<<"$text"
+  # 末尾の空行を落とす。
+  surface=$(printf '%s' "$surface"); detail=$(printf '%s' "$detail")
+  printf '%s' "$surface" | post_message || return 1
+  ts=$(jq -r '.ts // empty' "$work/slack-response.json")
+  [[ -z "$detail" || -z "$ts" ]] && return 0
+  # 表面は投稿済みなので、スレッドの失敗で全体を失敗にすると次の実行で表面が重複する。1回だけやり直し、だめなら警告に留める。
+  printf '%s' "$detail" | post_message "$ts" && return 0
+  sleep 2
+  printf '%s' "$detail" | post_message "$ts" && return 0
+  echo "スレッドへの投稿に失敗しました（表面は投稿済み）" >&2
+  return 0
+}
 # chat.postMessageでmarkdownブロックとして投稿する。リンクのプレビューは展開しない。
+# 引数にtsを渡すと、そのメッセージのスレッドに返信する。
 post_message() {
-  local text fallback header="$work/slack-header" response="$work/slack-response.json"
+  local text fallback thread_ts=${1:-} header="$work/slack-header" response="$work/slack-response.json"
   text=$(cat)
-  fallback=$(head -n 1 <<<"$text" | sed -e 's/^\*\*\[//' -e 's/\](.*$//')
+  if [[ -n "$thread_ts" ]]; then
+    fallback='詳細'
+  else
+    fallback=$(head -n 1 <<<"$text" | sed -e 's/^\*\*\[//' -e 's/\](.*$//')
+  fi
   printf 'Authorization: Bearer %s\n' "$NOTIFY_SLACK_TOKEN" >"$header"
-  jq -cn --arg ch "$NOTIFY_SLACK_CHANNEL_ID" --arg text "$text" --arg fb "$fallback" \
-    '{channel: $ch, text: $fb, unfurl_links: false, unfurl_media: false, blocks: [{type: "markdown", text: $text}]}' |
+  jq -cn --arg ch "$NOTIFY_SLACK_CHANNEL_ID" --arg text "$text" --arg fb "$fallback" --arg ts "$thread_ts" \
+    '{channel: $ch, text: $fb, unfurl_links: false, unfurl_media: false, blocks: [{type: "markdown", text: $text}]} + (if $ts == "" then {} else {thread_ts: $ts} end)' |
     curl -sS --max-time 60 -H "@$header" -H 'Content-Type: application/json; charset=utf-8' \
       --data-binary @- https://slack.com/api/chat.postMessage >"$response"
   rm -f "$header"
