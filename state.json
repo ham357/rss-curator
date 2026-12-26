@@ -4634,6 +4634,7 @@
     "64f3ed3e2bcd4dab0840b173fed5f48b8332b85feca0c39b77448396b0f14f6d": "2026-12-13T15:11:30.871878609Z",
     "64f6f2a31dfccc61fc43e3f4ed31d73a1be24037f6a012744b75a97bf00e9d88": "2026-10-25T01:38:45.137196599Z",
     "64f8f6de7f514a720f2e5f9339aa150a452f4d6cf55fec2aa105bb7854355e50": "2026-12-06T10:17:08.953268781Z",
+    "64ff10c9281d930c6dac0a28058cb57be9d44830b802ad658b8399ba2c8a277e": "2026-12-26T15:53:43.652603872Z",
     "64ff7288212de32d1cd4ef3544157ba63657a0ef82bbf2b09f15052a398bf626": "2026-12-13T15:11:25.891427178Z",
     "6502fab165bc9cf8bf62d2e69b211c583f321d796213d8f0fb128f1f4c6c5b8a": "2026-12-22T22:26:02.302080181Z",
     "6504fa93fcba7f84763e907ee5f9a7d30e8ff24dee3789643e99b85c05619b24": "2026-10-17T05:31:11.194794602Z",
@@ -15524,7 +15525,7 @@
       "failures": 2,
       "last_attempt": "2026-12-14T05:55:57.909874005Z",
       "next_attempt": "2026-12-14T06:55:57.909874005Z",
-      "last_seen": "2026-12-26T09:01:23.876069899Z"
+      "last_seen": "2026-12-26T15:54:19.7972553Z"
     },
     "185080442fe29985190c79358c4903335fe7e86a59fd87c2c6eea3c05f5c7f92": {
       "method": "http",
@@ -15631,6 +15632,15 @@
       "failures": 0,
       "last_attempt": "2026-12-23T10:53:19.792883367Z",
       "last_seen": "2026-12-23T10:53:19.792883367Z",
+      "stopped": true,
+      "stop_reason": "no_article_content"
+    },
+    "64ff10c9281d930c6dac0a28058cb57be9d44830b802ad658b8399ba2c8a277e": {
+      "method": "http",
+      "attempts": 1,
+      "failures": 0,
+      "last_attempt": "2026-12-26T15:53:43.652603872Z",
+      "last_seen": "2026-12-26T15:53:43.652603872Z",
       "stopped": true,
       "stop_reason": "no_article_content"
     },
@@ -15947,7 +15957,7 @@
       "failures": 2,
       "last_attempt": "2026-12-15T22:17:21.892510608Z",
       "next_attempt": "2026-12-15T23:17:21.892510608Z",
-      "last_seen": "2026-12-26T09:01:23.890293747Z"
+      "last_seen": "2026-12-26T15:54:19.813722318Z"
     },
     "eb850db32ab8532e835acb7c3b17a8521f03184e767e7246397e6bcf93cbeae0": {
       "method": "http",
