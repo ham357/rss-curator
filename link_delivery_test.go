@@ -82,7 +82,7 @@ func TestShellMessagePost(t *testing.T) {
 			if err := os.MkdirAll(filepath.Join(dir, "output", "pending"), 0700); err != nil {
 				t.Fatal(err)
 			}
-			md := "# 記事のタイトル\n\n原文URL: https://example.com/a\n\n情報源: 例\nscore: 1.5\n\nひとこと: 要点の1文\n\n- 要点\n\n**英語の表現**\n- \"fan out\": 意味\n"
+			md := "# 記事のタイトル\n\n原文URL: https://example.com/a\n\n情報源: 例\nscore: 1.5\n\nひとこと: 要点の1文\n\n- 要点\n\n**用語集**\n- WAL（Write-Ahead Log）: 意味\n"
 			if err := os.WriteFile(filepath.Join(dir, "output", "pending", "test.md"), []byte(md), 0600); err != nil {
 				t.Fatal(err)
 			}
@@ -125,7 +125,7 @@ func TestShellMessagePost(t *testing.T) {
 				}
 				return
 			}
-			thread := "- 要点\n\n**英語の表現**\n- \\\"fan out\\\": 意味"
+			thread := "- 要点\n\n**用語集**\n- WAL（Write-Ahead Log）: 意味"
 			if len(posts) != 2 || !strings.Contains(posts[1], `"thread_ts":"1.2"`) || !strings.Contains(posts[1], strings.ReplaceAll(thread, "\n", `\n`)) {
 				t.Fatal("スレッドの投稿本文が不正", string(body))
 			}
