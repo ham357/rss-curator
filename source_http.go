@@ -98,9 +98,29 @@ func (r *runner) fetchFeed(ctx context.Context, raw string) (*gofeed.Feed, error
 				return nil, err
 			}
 		}
-		slog.Info("RSS取得の失敗", "url", safeArticleURL(raw), "method", method)
+		// ここで失敗しても次の方法でやり直すので、失敗ではなく再試行として記録する。
+		// 次の方法でも読めなかったときは、呼び出し元が「RSSの処理に失敗しました」を出す。
+		httpStatus := 0
+		if status != nil {
+			httpStatus = status.Status
+		}
+		slog.Info("RSS取得の再試行", "url", safeArticleURL(raw), "method", method, "status", httpStatus, "next", r.nextFeedMethod(method))
 	}
 	return nil, err
+}
+
+// 失敗した方法の次に試す方法。試せる方法がなければnoneを返す。
+func (r *runner) nextFeedMethod(method string) string {
+	switch method {
+	case fetchHTTP:
+		return fetchJA4
+	case fetchJA4:
+		if r.dry || r.crawlbaseUnavailable(r.fetchTime()) != "" {
+			return "none"
+		}
+		return fetchCrawlbase
+	}
+	return "none"
 }
 
 // cf-mitigatedはCloudflareが公開しているChallenge Pageの識別ヘッダー。
