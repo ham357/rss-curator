@@ -123,12 +123,12 @@ to_slack_markdown() {
   [[ -n "$body" ]] && printf '\n%s' "$body"
   return 0
 }
-# 表面にはタイトル・ひとこと・As-is/To-beを出し、箇条書き・見るべきポイント・用語集はスレッドに書く。
-# 詳細の始まりは、最初の箇条書きか「見るべきポイント」「用語集」の見出しで判断する。
+# 表面にはタイトル・ひとこと・As-is/To-beを出し、箇条書き・見るべきポイント・用語集・英語の表現はスレッドに書く。
+# 詳細の始まりは、最初の箇条書きか「見るべきポイント」「用語集」「英語の表現」の見出しで判断する。
 post_with_thread() {
   local text=$1 surface="" detail="" line in_detail=0 ts
   while IFS= read -r line || [[ -n "$line" ]]; do
-    if (( ! in_detail )) && [[ "$line" =~ ^(-\ |\*\*見るべきポイント\*\*|\*\*用語集\*\*) ]]; then
+    if (( ! in_detail )) && [[ "$line" =~ ^(-\ |\*\*見るべきポイント\*\*|\*\*用語集\*\*|\*\*英語の表現\*\*) ]]; then
       in_detail=1
     fi
     if (( in_detail )); then detail+="$line"$'\n'; else surface+="$line"$'\n'; fi

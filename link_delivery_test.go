@@ -76,17 +76,17 @@ func TestShellMessagePost(t *testing.T) {
 	for _, tc := range []struct {
 		name, response string
 		fail           bool
-	}{{"ok", `{"ok":true}`, false}, {"error", `{"ok":false,"error":"missing_scope"}`, true}} {
+	}{{"ok", `{"ok":true,"ts":"1.2"}`, false}, {"error", `{"ok":false,"error":"missing_scope"}`, true}} {
 		t.Run(tc.name, func(t *testing.T) {
 			dir := t.TempDir()
 			if err := os.MkdirAll(filepath.Join(dir, "output", "pending"), 0700); err != nil {
 				t.Fatal(err)
 			}
-			md := "# 記事のタイトル\n\n原文URL: https://example.com/a\n\n情報源: 例\nscore: 1.5\n\n- 要点\n"
+			md := "# 記事のタイトル\n\n原文URL: https://example.com/a\n\n情報源: 例\nscore: 1.5\n\nひとこと: 要点の1文\n\n- 要点\n\n**英語の表現**\n- \"fan out\": 意味\n"
 			if err := os.WriteFile(filepath.Join(dir, "output", "pending", "test.md"), []byte(md), 0600); err != nil {
 				t.Fatal(err)
 			}
-			mock := "#!/usr/bin/env bash\nprintf '%s\\n' \"$@\" > \"$TEST_ARGS\"\ncat > \"$TEST_BODY\"\necho '" + tc.response + "'\n"
+			mock := "#!/usr/bin/env bash\nprintf '%s\\n' \"$@\" > \"$TEST_ARGS\"\n{ cat; echo; } >> \"$TEST_BODY\"\necho '" + tc.response + "'\n"
 			if err := os.WriteFile(filepath.Join(dir, "curl"), []byte(mock), 0700); err != nil {
 				t.Fatal(err)
 			}
@@ -109,9 +109,25 @@ func TestShellMessagePost(t *testing.T) {
 				t.Fatal("トークンのヘッダーファイルが残っています")
 			}
 			body, _ := os.ReadFile(filepath.Join(dir, "body"))
-			want := "**[記事のタイトル](https://example.com/a)**\n例 ・ score 1.5\n\n- 要点"
-			if !strings.Contains(string(body), `"type":"markdown"`) || !strings.Contains(string(body), strings.ReplaceAll(want, "\n", `\n`)) || !strings.Contains(string(body), `"unfurl_links":false`) {
-				t.Fatal("投稿本文が不正", string(body))
+			var posts []string
+			for _, line := range strings.Split(string(body), "\n") {
+				if line != "" {
+					posts = append(posts, line)
+				}
+			}
+			surface := "**[記事のタイトル](https://example.com/a)**\n例 ・ score 1.5\n\nひとこと: 要点の1文"
+			if !strings.Contains(posts[0], `"type":"markdown"`) || !strings.Contains(posts[0], strings.ReplaceAll(surface, "\n", `\n`)) || strings.Contains(posts[0], "要点\\n") || !strings.Contains(posts[0], `"unfurl_links":false`) {
+				t.Fatal("表面の投稿本文が不正", posts[0])
+			}
+			if tc.fail {
+				if len(posts) != 1 {
+					t.Fatal("失敗したのにスレッドへ投稿しています", string(body))
+				}
+				return
+			}
+			thread := "- 要点\n\n**英語の表現**\n- \\\"fan out\\\": 意味"
+			if len(posts) != 2 || !strings.Contains(posts[1], `"thread_ts":"1.2"`) || !strings.Contains(posts[1], strings.ReplaceAll(thread, "\n", `\n`)) {
+				t.Fatal("スレッドの投稿本文が不正", string(body))
 			}
 		})
 	}
