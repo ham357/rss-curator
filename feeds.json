@@ -331,5 +331,20 @@
     "name": "HL7 Blog",
     "url": "https://blog.hl7.org/rss.xml",
     "mode": "select"
+  },
+  {
+    "name": "はてなブックマーク テクノロジー",
+    "url": "https://b.hatena.ne.jp/hotentry/it.rss",
+    "mode": "select"
+  },
+  {
+    "name": "Hacker News",
+    "url": "https://hnrss.org/frontpage?points=100",
+    "mode": "select"
+  },
+  {
+    "name": "Zenn トレンド",
+    "url": "https://zenn.dev/feed",
+    "mode": "select"
   }
 ]

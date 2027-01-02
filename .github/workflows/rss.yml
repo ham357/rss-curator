@@ -72,7 +72,7 @@ jobs:
           # エラー文に正規化後のURLが出ても読めないよう、トークンの部分も伏せる。
           token=$(sed -n 's/.*[?&]token=\([^&]*\).*/\1/p' <<<"$HATENA_ANTENNA_FEED_URL")
           [[ -z "$token" ]] || echo "::add-mask::$token"
-          jq --arg url "$HATENA_ANTENNA_FEED_URL" '. + [{name: "はてな購読リスト", url: $url, mode: "select"}]' feeds.json >"$RUNNER_TEMP/feeds.json"
+          jq --arg url "$HATENA_ANTENNA_FEED_URL" '. + [{name: "はてな購読リスト", url: $url, mode: "all"}]' feeds.json >"$RUNNER_TEMP/feeds.json"
           mv "$RUNNER_TEMP/feeds.json" feeds.json
       - name: RSSを処理
         shell: bash
